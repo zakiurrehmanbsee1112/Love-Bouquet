@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love Afifa ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#1a0012,#400020,#000);
+}
+
+.container{
+text-align:center;
+position:relative;
+z-index:2;
+}
+
+h1{
+color:white;
+margin-bottom:20px;
+text-shadow:0 0 15px #ff4d88;
+}
+
+.bouquet{
+position:relative;
+width:320px;
+height:420px;
+margin:auto;
+}
+
+/* Wrapper */
+.wrapper{
+position:absolute;
+bottom:0;
+left:50%;
+transform:translateX(-50%);
+width:220px;
+height:220px;
+background:linear-gradient(#ffe6ee,#ffc0cb);
+clip-path:polygon(0 0,100% 0,75% 100%,25% 100%);
+}
+
+/* Ribbon */
+.ribbon{
+position:absolute;
+bottom:80px;
+left:50%;
+transform:translateX(-50%);
+width:70px;
+height:30px;
+background:#ff2d75;
+border-radius:8px;
+}
+
+.ribbon:before,
+.ribbon:after{
+content:"";
+position:absolute;
+width:35px;
+height:35px;
+background:#ff5c96;
+border-radius:50%;
+top:-2px;
+}
+
+.ribbon:before{
+left:-15px;
+}
+
+.ribbon:after{
+right:-15px;
+}
+
+/* Rose */
+.rose{
+position:absolute;
+}
+
+.flower{
+position:relative;
+width:70px;
+height:70px;
+}
+
+.petal{
+position:absolute;
+border-radius:50%;
+background:radial-gradient(circle,#ff9dbd,#ff2d75,#b30047);
+}
+
+.p1{
+width:40px;
+height:40px;
+top:15px;
+left:15px;
+z-index:5;
+}
+
+.p2{
+width:50px;
+height:50px;
+top:10px;
+left:0;
+}
+
+.p3{
+width:50px;
+height:50px;
+top:10px;
+right:0;
+}
+
+.p4{
+width:50px;
+height:50px;
+bottom:0;
+left:10px;
+}
+
+.stem{
+position:absolute;
+width:6px;
+height:120px;
+background:linear-gradient(#5bd65b,#1d6e1d);
+left:32px;
+top:60px;
+z-index:-1;
+}
+
+/* Flower positions */
+.r1{top:10px;left:125px;}
+.r2{top:60px;left:60px;}
+.r3{top:60px;left:190px;}
+.r4{top:120px;left:30px;}
+.r5{top:120px;left:220px;}
+.r6{top:140px;left:125px;}
+
+/* Button */
+button{
+margin-top:20px;
+padding:12px 24px;
+border:none;
+border-radius:30px;
+background:#ff2d75;
+color:white;
+font-size:16px;
+cursor:pointer;
+box-shadow:0 0 20px #ff2d75;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+#compliment{
+margin-top:20px;
+color:white;
+font-size:20px;
+max-width:500px;
+padding:0 15px;
+min-height:60px;
+text-shadow:0 0 10px hotpink;
+}
+
+/* Floating hearts */
+.heart{
+position:absolute;
+color:#ff4d88;
+font-size:20px;
+animation:float 8s linear infinite;
+opacity:.7;
+}
+
+@keyframes float{
+from{
+transform:translateY(100vh);
+}
+to{
+transform:translateY(-120vh);
+}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>💐 For My Love 💐</h1>
+
+<div class="bouquet">
+
+<div class="wrapper"></div>
+<div class="ribbon"></div>
+
+<div class="rose r1">
+<div class="flower">
+<div class="petal p2"></div>
+<div class="petal p3"></div>
+<div class="petal p4"></div>
+<div class="petal p1"></div>
+</div>
+<div class="stem"></div>
+</div>
+
+<div class="rose r2">
+<div class="flower">
+<div class="petal p2"></div>
+<div class="petal p3"></div>
+<div class="petal p4"></div>
+<div class="petal p1"></div>
+</div>
+<div class="stem"></div>
+</div>
+
+<div class="rose r3">
+<div class="flower">
+<div class="petal p2"></div>
+<div class="petal p3"></div>
+<div class="petal p4"></div>
+<div class="petal p1"></div>
+</div>
+<div class="stem"></div>
+</div>
+
+<div class="rose r4">
+<div class="flower">
+<div class="petal p2"></div>
+<div class="petal p3"></div>
+<div class="petal p4"></div>
+<div class="petal p1"></div>
+</div>
+<div class="stem"></div>
+</div>
+
+<div class="rose r5">
+<div class="flower">
+<div class="petal p2"></div>
+<div class="petal p3"></div>
+<div class="petal p4"></div>
+<div class="petal p1"></div>
+</div>
+<div class="stem"></div>
+</div>
+
+<div class="rose r6">
+<div class="flower">
+<div class="petal p2"></div>
+<div class="petal p3"></div>
+<div class="petal p4"></div>
+<div class="petal p1"></div>
+</div>
+<div class="stem"></div>
+</div>
+
+</div>
+
+<button id="complimentBtn">
+💖 Get Love Compliment
+</button>
+
+<div id="compliment">
+Click the button to receive a sweet compliment ❤️
+</div>
+
+</div>
+
+<script>
+const compliments = [
+"You have the most beautiful smile in the world ❤️",
+"You make every day feel special 🌹",
+"You are the prettiest flower in every garden 💐",
+"Your kindness makes you even more beautiful ✨",
+"You light up every room you enter 💖",
+"You are my favorite person in the world ❤️",
+"Your eyes shine brighter than the stars ⭐",
+"You make ordinary moments magical 🌸",
+"You are beautiful inside and out 🌹",
+"You make my heart smile every day 💕"
+];
+
+const button = document.getElementById("complimentBtn");
+const compliment = document.getElementById("compliment");
+
+button.addEventListener("click", () => {
+const random =
+compliments[Math.floor(Math.random() * compliments.length)];
+
+compliment.textContent = random;
+});
+
+/* Floating hearts */
+for(let i=0;i<25;i++){
+const heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+heart.style.fontSize=(15+Math.random()*25)+"px";
+document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
